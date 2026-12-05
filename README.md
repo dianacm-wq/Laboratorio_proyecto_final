@@ -18,7 +18,8 @@
   - [Objetivos específicos](#Objetivos--específicos)
 - [Definición y funcionamiento de cada componente selleccionado](#Definición--y--funcionamiento--de--cada--componente--selleccionado)
 - [Desarrollo del diseño hardware en Vivado](#Desarrollo--del--diseño--hardware--en--Vivado)
-- Desarrolo del software en Vitis
-- Pruebas individuales de cada compoenente
-- Puebas del diseño final
-  
+- [Desarrolo del software en Vitis](#Desarrolo--del--software--en--Vitis)
+- [Pruebas individuales de cada componente](#Pruebas--individuales--de--cada--componente)
+- [Puebas del diseño final](#Puebas--del--diseño--final)
+
+
