@@ -22,5 +22,4 @@
 - [Desarrollo del software en Vitis](#Desarrollo--del--software--en--Vitis)
 - [Pruebas individuales de cada componente](#Pruebas--individuales--de--cada--componente)
 - [Puebas del diseño final](#Puebas--del--diseño--final)
-
-
+- [Conclusiones](#Conclusiones)
