@@ -17,6 +17,7 @@
 - [Objetivo General](#Objetivo--General)
   - [Objetivos específicos](#Objetivos--específicos)
 - [Definición y funcionamiento de cada componente selleccionado](#Definición--y--funcionamiento--de--cada--componente--selleccionado)
+- [Funcionamiento general de la cama antisísmica](#Funcionamiento--general--de--la--cama--antisísmica)
 - [Desarrollo del diseño hardware en Vivado](#Desarrollo--del--diseño--hardware--en--Vivado)
 - [Desarrollo del software en Vitis](#Desarrollo--del--software--en--Vitis)
 - [Pruebas individuales de cada componente](#Pruebas--individuales--de--cada--componente)
